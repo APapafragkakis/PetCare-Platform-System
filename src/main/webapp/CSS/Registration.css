@@ -1,87 +1,69 @@
+@import url("theme.css");
+
 body {
-    margin: 0;
-    font-family: 'Arial', sans-serif;
-    background-color: #14161a;
-    color: #fff;
     display: flex;
     flex-direction: column;
     align-items: center;
-    justify-content: flex-start; /* Adjusted to align content at the top */
-    min-height: 0vh;
-}
-
-header {
-    background-color: #0e1013; /* Darker background color for the header */
-    color: #fff;
-    text-align: center;
-    padding: 1rem;
-    width: 100%;
-    margin-bottom: 20px; /* Add margin-bottom to create space between header and form */
-}
-
-.container {
-    margin: 0 auto;
-    max-width: 800px;
-}
-
-form {
-    background-color: #1f2329; /* Dark background color for the form */
-    padding: 20px;
-    box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
-    border-radius: 8px;
 }
 
 h3 {
-    color: #fff;
-}
-
-.form-group {
-    margin-bottom: 20px;
-}
-
-label {
-    color: #fff;
-}
-
-.form-control {
     width: 100%;
-    padding: 10px;
-    border: 1px solid #3e4d63;
-    border-radius: 4px;
-    background-color: #2f3640; /* Darker input background color */
-    color: #fff;
-    box-sizing: border-box;
+    max-width: 820px;
+    margin: 24px auto 12px;
+    padding: 0 1rem;
 }
 
-textarea {
-    resize: vertical;
+.registerForm {
+    width: 100%;
+    max-width: 820px;
+    margin: 0 auto 48px;
 }
 
-.btn-primary {
-    background-color: #3498db;
-    color: #fff;
-    padding: 10px 15px;
-    border: none;
-    border-radius: 4px;
-    cursor: pointer;
+form { margin: 0; }
+
+label { display: block; margin-bottom: 6px; font-weight: 500; }
+
+.form-check {
+    display: flex;
+    align-items: center;
+    gap: 6px;
+    margin: 8px 0;
 }
 
-.btn-primary:hover {
-    background-color: #2980b9;
+.form-check-inline {
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+    margin-right: 1.25rem;
 }
 
-.checkboxCat {
-    margin-right: 20px;
+.form-check-label { margin-bottom: 0; }
+
+.checkboxes { padding: 14px; background: var(--surface-2); border-radius: var(--radius-sm); }
+
+#showPasswordButton,
+#verifyCityButton {
+    margin-top: 10px;
+    font-size: 0.85rem;
+    padding: 8px 14px;
 }
 
-.ajaxContent {
-    color: #fff;
-}
+#passwordStrengthMessage,
+#error-message { margin-top: 8px; font-size: 0.85rem; }
+
+#passwordMismatchMessage { color: var(--danger); font-size: 0.85rem; }
 
 #Map {
-    height: 300px; /* Adjust the height as needed */
-    width: 70%;
-    border: 1px solid #3e4d63;
-    border-radius: 4px;
-    margin-top: 20px;
+    height: 320px;
+    width: 100%;
+    border: 1px solid var(--border-strong);
+    border-radius: var(--radius-sm);
+    margin-top: 12px;
+    overflow: hidden;
 }
+
+.text-center { text-align: center; }
+
+#submitButton { margin-top: 1rem; min-width: 200px; }
+
+.ajaxContent { color: var(--text); margin-top: 14px; }

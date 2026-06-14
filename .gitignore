@@ -1,0 +1,13 @@
+target/
+*.war
+*.class
+
+# IDE
+.idea/
+*.iml
+nbproject/private/
+.vscode/
+
+# OS
+Thumbs.db
+.DS_Store
